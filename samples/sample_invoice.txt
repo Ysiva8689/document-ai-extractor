@@ -1,0 +1,15 @@
+Acme Office Supplies LLC
+Invoice No: INV-2026-1042
+Invoice Date: 11/15/2026
+Due Date: 12/15/2026
+
+Bill To: GreenLite Technologies
+
+Description                       Qty     Amount
+Copy Paper A4 (case)                4 x $32.50
+Wireless Mouse                      2 x $24.99
+USB-C Docking Station               1 x $129.00
+
+Subtotal: $308.98
+Tax (8%): $24.72
+Total Due: $333.70
